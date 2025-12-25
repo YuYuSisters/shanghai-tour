@@ -1,0 +1,7 @@
+{
+  "name": "Shanghai 4-Night 5-Day Explorer",
+  "description": "A comprehensive travel companion app for a 4-night 5-day trip to Shanghai, featuring detailed itineraries, preparation checklists, transport guides, and payment setups.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
